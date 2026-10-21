@@ -1,0 +1,10 @@
+# Ignorar as pastas com os executaveis
+amostras_benignas/
+amostras_maliciosas/
+
+# Ignorar as bases de dados pesadas
+*.csv
+
+# Ignorar caches do Python
+__pycache__/
+*.pyc
